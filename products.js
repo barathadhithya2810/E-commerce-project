@@ -1,0 +1,20 @@
+export const products = [
+{
+id:1,
+name:"Laptop",
+price:799,
+image:"https://picsum.photos/300?1"
+},
+{
+id:2,
+name:"Smartphone",
+price:499,
+image:"https://picsum.photos/300?2"
+},
+{
+id:3,
+name:"Headphones",
+price:99,
+image:"https://picsum.photos/300?3"
+}
+];
